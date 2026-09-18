@@ -1,0 +1,2 @@
+# Explicit KOS VS Code extensions
+ms-python.python
