@@ -1,3 +1,4 @@
 # KOS packages installed from Fedora repositories
 uv
 gh
+code
